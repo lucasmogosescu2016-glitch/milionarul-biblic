@@ -113,3 +113,4 @@ input,select{font-size:17px;min-height:46px;padding:8px 12px;border:2px solid va
 @media(max-width:560px){.ans{grid-template-columns:minmax(0,1fr);gap:8px}.ans button{min-height:58px}.jk{grid-template-columns:minmax(0,1fr)}.qr{grid-template-columns:120px minmax(0,1fr)}.joker{font-size:16px}.top b{font-size:17px}.setup-top b{display:none}.who .clock{width:56px;height:56px;font-size:26px}}
 @media(prefers-reduced-motion:reduce){.in,.pulse{animation:none}}
 #add .btn{flex:none;padding-inline:18px}
+.q.lng{font-size:clamp(20px,2.3vw,32px)}.phone .q.lng{font-size:21px}
